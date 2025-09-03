@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Дамила Харасова
+  </title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+
+  <header class="header">
+    <div class="container">
+      <div class="profile">
+        <img src="" alt="Фото " class="profile-photo">
+        <div>
+          <h1>Дамила Харасова</h1>
+          <p>Frontend Developer</p>
+          <p>Email: <a href="mailto:ivan@example.com">damila@example.com</a> | Тел: +7 700 969 17 05</p>
+        </div>
+      </div>
+      <button id="themeToggle">🌙 Тема</button>
+    </div>
+
+<nav class="nav">
+  <a href="#about">Обо мне</a>
+  <a href="#experience">Опыт</a>
+  <a href="#skills">Навыки</a>                                                                                                                                                                                                     
+  <a href="#education">Образование</a>
+  <a href="#projects">Проекты</a>
+  <a href="#languages">Языки</a>
+  <a href="#contacts">Контакты</a>
+</nav>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section-reveal">
+    <h2>Обо мне</h2>
+    <p>Я фронтенд-разработчик с опытом создания адаптивных сайтов и приложений. Люблю писать чистый и понятный код, изучаю современные технологии.</p>
+  </section>
+  <!-- Experience -->
+  <section id="experience" class="section-reveal">
+    <h2>Опыт работы</h2>
+    <ul class="timeline">
+      <li>
+        <h3>Frontend Developer — ООО "Пример"</h3>
+        <span>2023-2025</span>
+        <p>Разработка и поддержка веб-приложений, внедрение адаптивного дизайна.</p>
+      </li>
+      <li>
+        <h3>Junior Developer — ИП "Тест"</h3>
+        <span>2022-2023</span>
+        <p>Верстка сайтов, работа с JavaScript и настройка форм.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section-reveal">
+    <h2>Навыки</h2>
+    <div class="skill">
+      <p>HTML5</p>
+      <div class="progress"><div data-progress="60"></div></div>
+    </div>
+    <div class="skill">
+      <p>CSS3</p>
+      <div class="progress"><div data-progress="65"></div></div>
+    </div>
+    <div class="skill">
+      <p>JavaScript</p>
+      <div class="progress"><div data-progress="70"></div></div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section-reveal">
+    <h2>Образование</h2>
+    <p></p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section-reveal">
+    <h2>Проекты</h2>
+    <div class="projects">
+      <div class="project-card" data-title="Сайт-портфолио" data-desc="Адаптивный сайт с использованием HTML, CSS, JS.">
+        <h3>Сайт-портфолио</h3>
+        <button>Подробнее</button>
+      </div>
+      <div class="project-card" data-title="Калькулятор услуг" data-desc="Интерактивный калькулятор стоимости услуг автосервиса.">
+        <h3>Калькулятор услуг</h3>
+        <button>Подробнее</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Languages -->
+  <section id="languages" class="section-reveal">
+    <h2>Языки</h2>
+    <ul>
+      <li>Русский,Казахский — Родной</li>
+      <li>Английский — A2</li>
+    </ul>
+  </section>
+
+  <!-- Contacts -->
+  <section id="contacts" class="section-reveal">
+    <h2>Связаться со мной</h2>
+    <form id="contactForm">
+      <label>Имя:<br><input type="text" name="name" required minlength="2"></label>
+      <label>Email:<br><input type="email" name="email" required></label>
+      <label>Сообщение:<br><textarea name="message" required minlength="10"></textarea></label>
+      <button type="submit">Отправить</button>
+      <p id="formStatus"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Дамила Харасова</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
